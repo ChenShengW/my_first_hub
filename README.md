@@ -1,2 +1,3 @@
-# my_first_hub
-nbhub
+# 记录有蓝桥杯嵌入式备赛过程中写的代码
+project是省赛前写的，比较基础
+GS_exercise是省赛结束到国赛前写的，做的是两道真题
