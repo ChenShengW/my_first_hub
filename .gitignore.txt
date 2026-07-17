@@ -1,0 +1,22 @@
+# --- 1. 编译产物 ---
+# 嵌入式常见的二进制和中间文件
+/**/*.o
+/**/*.d
+/**/*.crf
+/**/*.lnp
+/**/*.hex
+/**/*.bin
+/**/*.exe
+
+# --- 2. Keil MDK ---
+/**/MDK-ARM/*   # 忽略整个构建目录
+!/**/MDK-ARM/*.uvprojx  # 但保留工程文件
+!/**/MDK-ARM/*.uvoptx   # 保留调试配置
+!/**/MDK-ARM/startup_*.s # 保留启动文件
+
+# --- 3. CMake & IDE (来自图片版) ---
+/**/cmake-build-debug
+/**/.vscode
+/**/.idea
+/**/*.code-workspace
+
